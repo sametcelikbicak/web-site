@@ -38,7 +38,7 @@ const EXPERIENCES = [
 ];
 
 const ExperiencePage = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const years = new Date().getFullYear() - EXPERIENCE_START_YEAR;
 
@@ -76,7 +76,9 @@ const ExperiencePage = () => {
                   <span
                     className={`date-badge ${isEven ? 'badge-primary' : 'badge-muted'}`}
                   >
-                    {exp.startDate} &mdash; {exp.endDate}
+                    {exp.startDate} &mdash;{' '}
+                    {exp.endDate ||
+                      (i18n.language === 'tr' ? 'Günümüz' : 'Present')}
                   </span>
                   <h2 className="company-name">{company}</h2>
                   <p className="position-title">{position}</p>

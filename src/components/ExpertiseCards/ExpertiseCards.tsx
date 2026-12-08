@@ -36,10 +36,13 @@ const ExpertiseCards = () => {
       <div className="page-container">
         <h2 className="section-label">{t('expertise.label')}</h2>
         <div className="expertise-grid">
-          {EXPERTISE_DATA.map(({ icon: Icon, titleKey, descKey }) => (
-            <div key={titleKey} className="card expertise-card">
+          {EXPERTISE_DATA.map(({ icon: Icon, titleKey, descKey }, index) => (
+            <div
+              key={titleKey}
+              className={`card expertise-card${index === 3 ? ' expertise-card--wide' : ''}`}
+            >
               <div className="expertise-icon-wrapper">
-                <Icon width={24} height={24} className="expertise-icon" />
+                <Icon width={20} height={20} className="expertise-icon" />
               </div>
               <h3 className="expertise-title">{t(titleKey)}</h3>
               <p className="expertise-desc">{t(descKey)}</p>

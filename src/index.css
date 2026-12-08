@@ -251,7 +251,7 @@ button {
   margin-bottom: var(--space-lg);
   font-family: var(--font-display);
   font-size: var(--text-display);
-  font-weight: 800;
+  font-weight: 500;
   color: var(--color-text);
 }
 
@@ -274,9 +274,8 @@ button {
 .section-label {
   font-family: var(--font-label);
   font-size: var(--text-h2);
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 0;
   color: var(--color-text);
   line-height: 1.2;
 }

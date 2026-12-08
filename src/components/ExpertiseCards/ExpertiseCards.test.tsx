@@ -4,7 +4,7 @@ import ExpertiseCards from '@/components/ExpertiseCards/ExpertiseCards';
 describe('ExpertiseCards', () => {
   it('renders section label', () => {
     render(<ExpertiseCards />);
-    expect(screen.getByText('EXPERTISE')).toBeInTheDocument();
+    expect(screen.getByText('Expertise')).toBeInTheDocument();
   });
 
   it('renders 4 expertise cards', () => {

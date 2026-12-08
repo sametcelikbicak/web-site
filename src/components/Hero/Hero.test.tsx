@@ -29,8 +29,6 @@ describe('Hero', () => {
     expect(
       screen.getByText('Shaping the Future with Code and Design.')
     ).toBeInTheDocument();
-    // {{years}} interpolation splits the sentence across text nodes, so match on
-    // the full element text rather than the first fragment.
     expect(
       screen.getByText(/Principal Software Specialist with over \d+ years/)
     ).toBeInTheDocument();

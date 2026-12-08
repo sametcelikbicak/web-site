@@ -4,10 +4,13 @@
   padding: var(--space-xs) 0 var(--space-lg) 0;
 }
 
+/* Base (mobile & tablet): one centered column — nav, socials, copyright.
+   The split row below only fits once there is room for both on one line. */
 .footer-inner {
   display: flex;
   flex-direction: column;
   align-items: center;
+  gap: var(--space-3xs);
   text-align: center;
 }
 
@@ -44,7 +47,7 @@
 /* Site map. flex-wrap is the whole responsive story: seven labels need roughly
    430px on one line, so they fold below ~768px and sit on one row above. */
 .footer-nav {
-  margin-bottom: var(--space-3xs);
+  margin-bottom: 0;
 }
 
 .footer-nav-list {
@@ -68,4 +71,31 @@
 
 .footer-nav-link:hover {
   color: var(--color-primary);
+}
+
+/* Wide screens: one row for the sitemap and the socials (sitemap left, socials
+   right, flex-wrap is the safety net if they ever fail to fit), and a second
+   full-width row for the copyright, aligned with the sitemap. 1024px is the
+   point where nav (~530px) + socials (~270px) + gutters stop wrapping. */
+@media (min-width: 1024px) {
+  .footer-inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2xs) var(--space-lg);
+    text-align: left;
+  }
+
+  .footer-social {
+    margin-left: auto;
+  }
+
+  .footer-copy {
+    flex-basis: 100%;
+  }
+
+  .footer-nav-list {
+    justify-content: flex-start;
+  }
 }

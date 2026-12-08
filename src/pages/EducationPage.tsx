@@ -6,20 +6,20 @@ const EDUCATIONS = [
   {
     key: 'ahmetYeseviUniversity',
     graduationGrade: '2.6 / 4.0',
-    startDate: '09-2018',
-    endDate: '06-2019',
+    startDate: '09/2018',
+    endDate: '06/2019',
   },
   {
     key: 'anadoluUniversity',
     graduationGrade: '65.31 / 100',
-    startDate: '09-2007',
-    endDate: '06-2012',
+    startDate: '09/2007',
+    endDate: '06/2012',
   },
   {
     key: 'dokuzEylulUniversity',
     graduationGrade: '2.29 / 4.0',
-    startDate: '09-2005',
-    endDate: '06-2007',
+    startDate: '09/2005',
+    endDate: '06/2007',
   },
 ];
 

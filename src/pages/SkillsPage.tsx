@@ -1,10 +1,15 @@
 import { useTranslation } from 'react-i18next';
 import './SkillsPage.css';
 import AngularIcon from '@/components/Icons/AngularIcon';
+import AntigravityIcon from '@/components/Icons/AntigravityIcon';
 import BitbucketIcon from '@/components/Icons/BitbucketIcon';
+import ClaudeIcon from '@/components/Icons/ClaudeIcon';
+import CodexIcon from '@/components/Icons/CodexIcon';
 import CssIcon from '@/components/Icons/CssIcon';
+import DevinIcon from '@/components/Icons/DevinIcon';
 import DockerIcon from '@/components/Icons/DockerIcon';
 import DotnetIcon from '@/components/Icons/DotnetIcon';
+import FreebuffIcon from '@/components/Icons/FreebuffIcon';
 import GithubIcon from '@/components/Icons/GithubIcon';
 import GitIcon from '@/components/Icons/GitIcon';
 import GitlabIcon from '@/components/Icons/GitlabIcon';
@@ -14,6 +19,10 @@ import NestjsIcon from '@/components/Icons/NestjsIcon';
 import NextdotjsIcon from '@/components/Icons/NextdotjsIcon';
 import NodedotjsIcon from '@/components/Icons/NodedotjsIcon';
 import NpmIcon from '@/components/Icons/NpmIcon';
+import OhMyPiIcon from '@/components/Icons/OhMyPiIcon';
+import OmniRouteIcon from '@/components/Icons/OmniRouteIcon';
+import OpencodeIcon from '@/components/Icons/OpencodeIcon';
+import PiIcon from '@/components/Icons/PiIcon';
 import PnpmIcon from '@/components/Icons/PnpmIcon';
 import ReactIcon from '@/components/Icons/ReactIcon';
 import SharpIcon from '@/components/Icons/SharpIcon';
@@ -57,6 +66,20 @@ const SKILL_CATEGORIES = [
       { name: 'NPM', icon: NpmIcon },
       { name: 'Yarn', icon: YarnIcon },
       { name: 'PNPM', icon: PnpmIcon },
+    ],
+  },
+  {
+    category: 'AI Agents & Tools',
+    skills: [
+      { name: 'OpenCode', icon: OpencodeIcon },
+      { name: 'Claude', icon: ClaudeIcon },
+      { name: 'Codex', icon: CodexIcon },
+      { name: 'Pi', icon: PiIcon },
+      { name: 'omp(oh-my-pi)', icon: OhMyPiIcon },
+      { name: 'Freebuff', icon: FreebuffIcon },
+      { name: 'Antigravity', icon: AntigravityIcon },
+      { name: 'Devin', icon: DevinIcon },
+      { name: 'OmniRoute', icon: OmniRouteIcon },
     ],
   },
 ];

@@ -11,9 +11,22 @@ describe('SkillsPage', () => {
     ).toBeInTheDocument();
   });
 
-  it('renders 3 skill categories', () => {
+  it('renders 4 skill categories', () => {
     const { container } = render(<SkillsPage />);
-    expect(container.querySelectorAll('.skill-category')).toHaveLength(3);
+    expect(container.querySelectorAll('.skill-category')).toHaveLength(4);
+  });
+
+  it('renders the AI Agents category with its agents', () => {
+    render(<SkillsPage />);
+    expect(screen.getByText('AI Agents & Tools')).toBeInTheDocument();
+    expect(screen.getByText('OpenCode')).toBeInTheDocument();
+    expect(screen.getByText('Claude')).toBeInTheDocument();
+    expect(screen.getByText('Codex')).toBeInTheDocument();
+    expect(screen.getAllByText('omp(oh-my-pi)')).toHaveLength(1);
+    expect(screen.getByText('OmniRoute')).toBeInTheDocument();
+    expect(screen.getByText('Freebuff')).toBeInTheDocument();
+    expect(screen.getByText('Antigravity')).toBeInTheDocument();
+    expect(screen.getByText('Devin')).toBeInTheDocument();
   });
 
   it('renders skill cards with icon wrappers', () => {

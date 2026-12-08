@@ -32,7 +32,7 @@
   "about": {
     "title": "About",
     "subtitle": "My Journey",
-    "description": "I have been working in the software industry since 2007. During this time, I have held positions as Software Developer, Senior Software Developer, and Team Lead.\n\nI possess extensive experience in software development. I have developed web (frontend & backend) and Android (Xamarin) applications using object-oriented programming, software design patterns, principles, methodologies, and various development tools. I leverage my technical and analytical skills to solve problems both independently and as part of a team.\n\nUntil 2024, I worked as a Fullstack Developer, and since then, I have continued my career as a Principal Software Specialist, focusing on Frontend development. Throughout my career, I have been working with technologies such as Angular, TypeScript, HTML, CSS, JavaScript, and React."
+    "description": "I have been working in the software industry since 2007. During this time, I have held positions as Software Developer, Senior Software Developer, and Team Lead, and I am currently working as a Principal Software Specialist.\n\nI possess extensive experience in software development. I leverage my technical and analytical skills to solve problems both independently and as part of a team. Since 2025, I have been continuing development with Agentic development and making processes AI-compatible."
   },
   "footer": {
     "copyright": "Samet ÇELİKBIÇAK. All rights reserved.",
@@ -57,7 +57,7 @@
   },
   "skills": {
     "title": "Skills",
-    "subtitle": "My technical skills include modern web technologies, backend architectures, and DevOps tools."
+    "subtitle": "My technical skills include modern web technologies, backend architectures, DevOps tools, and the AI agents I use day to day."
   },
   "profile": {
     "name": "Samet ÇELİKBIÇAK",

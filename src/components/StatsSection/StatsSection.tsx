@@ -7,7 +7,6 @@ const STATS = [
   { value: 'experience', key: 'experience' },
   { value: '50+', key: 'projects' },
   { value: '20+', key: 'stack' },
-  { value: '100%', key: 'satisfaction' },
 ];
 
 const StatsSection = () => {
@@ -19,7 +18,9 @@ const StatsSection = () => {
       <div className="stats-grid">
         {STATS.map((stat) => (
           <div key={stat.key} className="stat-item">
-            <span className="stat-value">
+            <span
+              className={`stat-value${stat.key === 'experience' ? ' stat-value--primary' : ''}`}
+            >
               {stat.key === 'experience' ? `${years}+` : stat.value}
             </span>
             <span className="stat-label">{t(`stats.${stat.key}`)}</span>

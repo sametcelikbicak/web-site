@@ -39,7 +39,7 @@ const SOCIAL_LINKS = [
   },
   {
     name: 'Stack Overflow',
-    url: 'https://stackoverflow.com/users/10509056/samet-%c3%87el%c4%b0kbi%c3%87ak',
+    url: 'https://stackoverflow.com/users/sametcelikbicak',
     icon: StackOverflowIcon,
   },
 ];

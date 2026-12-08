@@ -7,38 +7,38 @@ const EXPERIENCE_START_YEAR = 2007;
 const EXPERIENCES = [
   {
     key: 'etiya',
-    startDate: '02-2024',
+    startDate: '02/2024',
     endDate: '',
   },
   {
     key: 'virtudev',
-    startDate: '06-2018',
-    endDate: '01-2024',
+    startDate: '06/2018',
+    endDate: '01/2024',
   },
   {
     key: 'univera',
-    startDate: '12-2015',
-    endDate: '05-2018',
+    startDate: '12/2015',
+    endDate: '05/2018',
   },
   {
     key: 'agito',
-    startDate: '09-2012',
-    endDate: '09-2014',
+    startDate: '09/2012',
+    endDate: '09/2014',
   },
   {
     key: 'doganata',
-    startDate: '03-2012',
-    endDate: '08-2012',
+    startDate: '03/2012',
+    endDate: '08/2012',
   },
   {
     key: 'birim',
-    startDate: '07-2007',
-    endDate: '01-2012',
+    startDate: '07/2007',
+    endDate: '01/2012',
   },
 ];
 
 const ExperiencePage = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const years = new Date().getFullYear() - EXPERIENCE_START_YEAR;
 
@@ -76,7 +76,9 @@ const ExperiencePage = () => {
                   <span
                     className={`date-badge ${isEven ? 'badge-primary' : 'badge-muted'}`}
                   >
-                    {exp.startDate} &mdash; {exp.endDate}
+                    {exp.startDate} &mdash;{' '}
+                    {exp.endDate ||
+                      (i18n.language === 'tr' ? 'Günümüz' : 'Present')}
                   </span>
                   <h2 className="company-name">{company}</h2>
                   <p className="position-title">{position}</p>

@@ -186,7 +186,14 @@ const Header = () => {
             aria-label={t('header.closeMenu')}
             onClick={() => setMenuOpen(false)}
           >
-            ✕
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                d="M18 6L6 18M6 6l12 12"
+              />
+            </svg>
           </button>
         </div>
         <nav className="mobile-nav" aria-label={t('header.mobileNav')}>

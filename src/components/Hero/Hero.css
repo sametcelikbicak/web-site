@@ -29,7 +29,7 @@
 .hero-title {
   font-family: var(--font-display);
   font-size: var(--text-display);
-  font-weight: 700;
+  font-weight: 500;
   color: var(--color-text);
   line-height: 1.1;
   letter-spacing: -0.02em;
@@ -53,8 +53,9 @@
      what produced the 0.29 CLS. */
   aspect-ratio: 2 / 3;
   background: var(--color-surface-high);
-  border-radius: var(--radius-2xl);
+  border-radius: 16px;
   overflow: hidden;
+  border: 1px solid var(--color-ghost-border);
 }
 
 @media (min-width: 768px) {
@@ -76,14 +77,6 @@
   aspect-ratio: 2 / 3;
   object-fit: cover;
   border-radius: inherit;
-  border: 2px solid var(--color-ghost-border);
-  transition:
-    border-color var(--transition-base),
-    opacity 0.3s ease;
-}
-
-.hero-image:hover {
-  border-color: var(--color-primary);
 }
 
 .hero-actions {
@@ -97,7 +90,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: var(--space-sm) var(--space-xl);
+  min-height: 44px;
+  padding: var(--space-md) var(--space-xl);
   border-radius: var(--radius);
   border: 1px solid var(--color-outline-variant);
   font-family: var(--font-body);

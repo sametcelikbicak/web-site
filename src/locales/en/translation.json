@@ -6,7 +6,7 @@
     "viewProjects": "View projects"
   },
   "expertise": {
-    "label": "EXPERTISE",
+    "label": "Expertise",
     "frontend": {
       "title": "Frontend & UI",
       "desc": "Crafting responsive, accessible, and performant user interfaces using modern web technologies like Angular, React, TypeScript, JavaScript and Tailwind CSS."
@@ -25,10 +25,9 @@
     }
   },
   "stats": {
-    "experience": "YEARS OF EXPERIENCE",
-    "projects": "COMPLETED PROJECTS",
-    "stack": "TECHNOLOGY STACK",
-    "satisfaction": "CUSTOMER SATISFACTION"
+    "experience": "Years of experience",
+    "projects": "Completed projects",
+    "stack": "Technology stack"
   },
   "about": {
     "title": "About",
@@ -73,7 +72,7 @@
       "company": "Etiya",
       "position": "Principal Software Specialist",
       "desc": "Leading the frontend architecture and development of enterprise telecommunications software. Adding and modifying new features based on customer requests. Developing products from scratch based on customer requirements.",
-      "tech": ["Angular", "React", "TypeScript", "JavaScript", "Tailwind CSS", "Git", "AI"]
+      "tech": ["AI", "Angular", "React", "TypeScript", "JavaScript", "Tailwind CSS", "Git"]
     },
     "virtudev": {
       "company": "VirtuDev",
@@ -187,7 +186,7 @@
   },
   "home": {
     "recentPosts": {
-      "title": "LATEST POSTS",
+      "title": "Latest posts",
       "viewAll": "All posts",
       "trOnlyNote": "These posts are published in Turkish only.",
       "enShortNote": "More English posts coming soon."

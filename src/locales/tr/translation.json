@@ -6,7 +6,7 @@
     "viewProjects": "Projeleri gör"
   },
   "expertise": {
-    "label": "UZMANLIK ALANLARI",
+    "label": "Uzmanlık alanları",
     "frontend": {
       "title": "Frontend & UI",
       "desc": "Angular, React, TypeScript, JavaScript ve Tailwind CSS gibi modern web teknolojilerini kullanarak duyarlı, erişilebilir ve performanslı kullanıcı arayüzleri oluşturma."
@@ -25,10 +25,9 @@
     }
   },
   "stats": {
-    "experience": "YILLIK DENEYİM",
-    "projects": "TAMAMLANAN PROJE",
-    "stack": "TEKNOLOJİ YIĞINI",
-    "satisfaction": "MÜŞTERİ MEMNUNİYETİ"
+    "experience": "Yıllık deneyim",
+    "projects": "Tamamlanan proje",
+    "stack": "Teknoloji yığını"
   },
   "about": {
     "title": "Hakkımda",
@@ -73,7 +72,7 @@
       "company": "Etiya",
       "position": "Principal Software Specialist",
       "desc": "Kurumsal telekom yazılımları için frontend mimarisi ve geliştirmesine liderlik etme. Müşteri talepleri doğrultusunda yeni özellik ekleme ve düzenleme. Sıfırdan müşteri talepleri doğrultusunda ürün geliştirme",
-      "tech": ["Angular", "React", "TypeScript", "JavaScript", "Tailwind CSS", "Git", "AI"]
+      "tech": ["AI", "Angular", "React", "TypeScript", "JavaScript", "Tailwind CSS", "Git"]
     },
     "virtudev": {
       "company": "VirtuDev",
@@ -187,7 +186,7 @@
   },
   "home": {
     "recentPosts": {
-      "title": "SON YAZILAR",
+      "title": "Son yazılar",
       "viewAll": "Tüm yazılar",
       "trOnlyNote": "Bu yazılar yalnızca Türkçe olarak yayımlandı.",
       "enShortNote": "İngilizce içerik yakında."
